@@ -94,6 +94,7 @@
 [CREATE] NotificationWidget
 [CREATE] FadeDialog
 [SPIN] start
+```
 ## Контрольны вопросы
 1. Как анимировать стандартное свойство виджета, например положение?
 Создать QPropertyAnimation(widget, "pos", parent), задать начальный и конечный QPoint, длительность и кривую, затем вызвать start(). Анимация меняет свойство через метаобъект Qt.
